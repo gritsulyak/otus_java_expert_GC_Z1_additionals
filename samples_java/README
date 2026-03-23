@@ -1,0 +1,3 @@
+ -XX:+DisableExplicitGC
+
+ -XX:+UseG1GC      -Xmx512m      -Xlog:gc*:file=g1_demo.log:time,uptime,level,tags      -XX:MaxGCPauseMillis=200
